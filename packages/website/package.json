@@ -113,7 +113,7 @@
     "input-otp": "^1.4.2",
     "katex": "^0.16.22",
     "leaflet": "^1.9.4",
-    "lodash-es": "^4.17.21",
+    "lodash-es": "^4.18.1",
     "lucide-react": "^0.544.0",
     "mdast-util-mdx": "^3.0.0",
     "mjml": "^4.15.3",
